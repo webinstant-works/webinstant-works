@@ -1,4 +1,4 @@
-<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,50:FF0080,100:4A00E0&height=280&section=header&text=WEBINSTANT&fontSize=80&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Launch%20Fast.%20Look%20Great.%20%7C%20Web%20Development%20Agency&descAlignY=55&descSize=18" width="100%"/> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2800&pause=700&color=FF0080,A855F7,4A00E0&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=100&lines=Launch+Fast.+Look+Great.+%F0%9F%9A%80;Building+Websites+That+Convert+%F0%9F%92%BB;Portfolios+%2B+Business+%2B+E-Commerce+%E2%9A%A1;Fast.+Responsive.+SEO-Ready.+%F0%9F%A7%A0" alt="Typing SVG"/> <br/>
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8E2DE2,50:FF0080,100:4A00E0&height=280&section=header&text=WEBINSTANT&fontSize=80&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Launch%20Fast.%20Look%20Great.%20%7C%20Web%20Development%20Agency&descAlignY=55&descSize=18" width="100%"/> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=2800&pause=700&color=FF0080,A855F7,4A00E0&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=100&lines=Launch+Fast.+Look+Great.+%F0%9F%9A%80;" alt="Typing SVG"/> <br/>
 
 <a href="https://www.webinstant.online"><img src="https://img.shields.io/badge/🌐_LIVE-webinstant.online-8E2DE2?style=for-the-badge&labelColor=1a1a2e"/></a> <a href="https://wa.me/919871072210"><img src="https://img.shields.io/badge/💬_WhatsApp-Chat%20Now-25D366?style=for-the-badge&labelColor=1a1a2e"/></a> <a href="mailto:businesswebinstant@gmail.com"><img src="https://img.shields.io/badge/📬_Available-For%20New%20Projects-brightgreen?style=for-the-badge&labelColor=1a1a2e"/></a>
 
@@ -87,11 +87,7 @@ Response_time: 12–18 business hours
 
 ## 📌 Pinned Projects
 
-<div align="center">
-
-<a href="https://github.com/webinstant-works/WebInstant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=webinstant-works&repo=WebInstant&theme=radical&hide_border=true"/></a> <a href="https://github.com/webinstant-works/NestFinder"><img src="https://github-readme-stats.vercel.app/api/pin/?username=webinstant-works&repo=NestFinder&theme=radical&hide_border=true"/></a> <a href="https://github.com/webinstant-works/ProMethodGym"><img src="https://github-readme-stats.vercel.app/api/pin/?username=webinstant-works&repo=ProMethodGym&theme=radical&hide_border=true"/></a> <a href="https://github.com/webinstant-works/Singhal-Dental-Clinic"><img src="https://github-readme-stats.vercel.app/api/pin/?username=webinstant-works&repo=Singhal-Dental-Clinic&theme=radical&hide_border=true"/></a>
-
-</div> <details> <summary align="center">📂 <b>Click to see the full project table</b></summary> <br/>
+ <details> <summary align="center">📂 <b>Click to see the full project table</b></summary> <br/>
 
 |Project|Stack|Description|
 |---|---|---|
